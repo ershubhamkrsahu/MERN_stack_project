@@ -9,7 +9,7 @@ MERN Stack Project - Learning Platform
 
 </h1>
 <p align="center"> 
-    by Jones Tse
+    by ershubhamkrsahu Tse
   </p>
 
 
