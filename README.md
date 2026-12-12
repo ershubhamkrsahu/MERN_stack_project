@@ -1,7 +1,8 @@
+> **Recovered project:** This repository was recovered from my previously banned GitHub account [@ShubhamKumarSahu-svg](https://github.com/ShubhamKumarSahu-svg) and is now maintained by [@ershubhamkrsahu](https://github.com/ershubhamkrsahu).
 
 <h1 align="center">
   <br>
- <img src="https://raw.githubusercontent.com/chunghei0116/MERN_stack_project/main/intro.png" >
+ <img src="https://raw.githubusercontent.com/ershubhamkrsahu/MERN_stack_project/main/intro.png" >
 
   <br>
 MERN Stack Project - Learning Platform
@@ -9,7 +10,7 @@ MERN Stack Project - Learning Platform
 
 </h1>
 <p align="center"> 
-    by ershubhamkrsahu Tse
+    by ershubhamkrsahu
   </p>
 
 
@@ -59,7 +60,7 @@ Open it on Google Chrome with port3000
 
 ## Support
 
-<a href="https://jonestse.netlify.app"><img src="https://www.buymeacoffee.com/assets/img/custom_images/purple_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a>
+<a href="https://mern-stack-project-ershubhamkrsahu.vercel.app"><img src="https://www.buymeacoffee.com/assets/img/custom_images/purple_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a>
 
 
 
